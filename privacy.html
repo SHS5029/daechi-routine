@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대치루틴 개인정보처리방침</title>
+<style>
+body{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.7;color:#1a1f36;max-width:720px;margin:0 auto;padding:24px 20px 64px;word-break:keep-all}
+h1{font-size:24px}h2{font-size:18px;margin-top:32px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #d9dce6;padding:8px 10px;text-align:left;vertical-align:top;font-size:14px}th{background:#f4f6fb}.note{background:#f4f6fb;padding:12px 16px;border-radius:12px;font-size:14px}
+</style>
+</head>
+<body>
+<p><a href="./">← 대치루틴</a></p>
+<h1>대치루틴 개인정보처리방침</h1>
+<p class="note">이 문서는 테스트 기간에 쓰는 임시 방침(문서 버전 draft-1)입니다. 정식 출시 전에 정식 방침으로 바뀝니다. 적용 대상은 "대치루틴 부모" 앱과 "대치루틴" 앱입니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+<table>
+<tr><th>누구의 정보</th><th>항목</th><th>수집 방법</th></tr>
+<tr><td>보호자</td><td>로그인 계정의 식별자와 이메일 주소(Google 또는 Apple 로그인), 휴대전화 번호</td><td>"대치루틴 부모" 앱에서 로그인하고 휴대전화 인증을 할 때</td></tr>
+<tr><td>자녀</td><td>별명, 출생 연월, 학년</td><td>보호자가 "대치루틴 부모" 앱에 입력</td></tr>
+<tr><td>자녀</td><td>풀이 기록(문항별 답, 맞고 틀림, 푼 시각), 연결한 기기의 종류와 이름</td><td>자녀가 "대치루틴" 앱에서 문제를 풀 때</td></tr>
+<tr><td>보호자</td><td>올린 학습 자료(PDF, CSV, 문제지·교재를 찍은 사진)와 그 자료로 만든 문항</td><td>보호자가 "대치루틴 부모" 앱에서 자료를 올리거나 사진을 찍어 올릴 때</td></tr>
+</table>
+<p>문제지나 교재의 사진에는 자녀의 이름, 학교, 점수, 필적이 찍힐 수 있습니다. 앱은 올리기 전에 사진의 위치 정보(EXIF)를 지웁니다. 사진의 글을 옮길 때 이름·학교·점수 칸은 옮기지 않지만, 사진 원본에는 남으므로 이름이 적힌 칸은 가리고 찍기를 권합니다.</p>
+<p>"대치루틴" 앱(자녀용)은 자녀에게서 이름, 연락처, 사진, 위치를 받지 않습니다. 회원 가입이 없고, 보호자가 만든 연결 코드로만 연결됩니다. 두 앱에는 광고가 없고, 광고나 이용 분석을 위한 외부 도구를 넣지 않았습니다.</p>
+
+<h2>2. 이용 목적</h2>
+<ul>
+<li>보호자 본인 확인과 계정 관리</li>
+<li>올린 자료로 문항을 만들고 자녀에게 매일의 학습 미션을 제공</li>
+<li>보호자에게 자녀의 학습 현황을 표시</li>
+<li>동의 사실의 확인과 기록</li>
+</ul>
+
+<h2>3. 보관 기간과 삭제</h2>
+<p>보호자가 탈퇴하거나 삭제를 요청할 때까지 보관하고(올린 자료와 사진은 그 자료의 세트가 있는 동안 보관합니다), 요청을 받으면 지체 없이 지웁니다. 삭제를 요청하는 방법은 <a href="delete-account.html">계정과 데이터 삭제 안내</a>에 있습니다. 테스트 기간에는 데이터가 예고 없이 지워질 수 있습니다.</p>
+
+<h2>4. 처리를 맡기는 곳과 국외 처리</h2>
+<table>
+<tr><th>맡는 곳</th><th>맡기는 일</th><th>처리 위치</th></tr>
+<tr><td>Supabase(데이터베이스, 로그인, 파일 보관)</td><td>위 1번의 정보 보관</td><td>대한민국(서울)</td></tr>
+<tr><td>Amazon Web Services(서버)</td><td>서버 운영</td><td>대한민국(서울)</td></tr>
+<tr><td>Amazon Bedrock을 통해 쓰는 AI 모델</td><td>올린 자료의 글과 사진을 읽고 문항을 만들고 검수</td><td>미국 등 국외</td></tr>
+</table>
+<p>AI 모델에는 보호자가 올린 자료의 글, 올린 사진, 자녀의 학년만 전달합니다. 보호자와 자녀의 이름, 별명, 전화번호, 이메일 주소는 따로 전달하지 않습니다. 다만 사진에 찍힌 이름 등은 사진과 함께 전달될 수 있습니다. AI가 사진의 글을 틀리게 옮길 수 있어, 보호자가 원본 사진과 견줘 확인하고 승인한 문항만 자녀에게 나갑니다. 그 밖에 법령에 따른 경우가 아니면 개인정보를 제3자에게 제공하지 않습니다.</p>
+
+<h2>5. 아동의 개인정보</h2>
+<p>자녀의 정보는 보호자가 직접 입력하고 동의한 범위에서만 처리합니다. 보호자는 언제든지 자녀 정보의 열람, 정정, 삭제를 요청할 수 있습니다.</p>
+
+<h2>6. 안전하게 지키기 위한 조치</h2>
+<p>앱과 서버 사이의 통신은 암호화(HTTPS)합니다. 가족의 데이터는 그 가족의 보호자와 연결된 자녀 기기만 볼 수 있게 접근을 제한합니다.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보에 관한 문의와 요청은 아래 주소로 보내 주십시오.<br>이메일: <a href="mailto:hs502983@gmail.com">hs502983@gmail.com</a></p>
+
+<p>시행일: 2026년 11월 13일(사진 자료 추가: 2026년 11월 15일)</p>
+</body>
+</html>
