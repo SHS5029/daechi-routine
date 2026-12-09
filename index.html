@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>대치루틴 — 올린 문제지가 아이의 매일 공부가 됩니다</title>
-<meta name="description" content="보호자가 문제지·교재·단어장을 올리면 AI가 문항을 만들고, 보호자가 확인한 문항만 아이에게 매일 미션으로 나갑니다. 틀린 문제는 다시 묻고, 배운 문제는 알맞은 때에 복습합니다.">
+<title>대치루틴 — 학원에 가지 않아도 매일 공부하는 습관</title>
+<meta name="description" content="대치루틴은 학원에 가지 않아도 매일 공부하는 습관이 잡히도록 돕는 서비스입니다. 학교 프린트로 문제를 만들고, 여러 AI가 서로 확인하고, 시험일에 맞춰 매일의 분량을 나눕니다. 7일 무료 체험.">
 <meta property="og:title" content="대치루틴">
-<meta property="og:description" content="올린 문제지가 아이의 매일 공부가 됩니다.">
-<meta property="og:image" content="assets/img/a-home-progress.jpg">
+<meta property="og:description" content="학원에 가지 않아도, 매일 공부하는 습관. 7일 무료 체험으로 시작해 보세요.">
+<meta property="og:image" content="assets/img/c-solve.jpg">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,13 +20,14 @@
 <header class="top">
   <div class="wrap">
     <a class="brand jua" href="./">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17" r="12" fill="#FFC83D" stroke="#1a1640" stroke-width="2"/><circle cx="16" cy="17" r="8.5" fill="#FFF6E2"/><circle cx="13.2" cy="16" r="1.2" fill="#1a1640"/><circle cx="18.8" cy="16" r="1.2" fill="#1a1640"/><path d="M13 19.5q3 2.4 6 0" stroke="#1a1640" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+      <img src="assets/img/memonyang_study.png" alt="" width="30" height="30">
       대치루틴
     </a>
     <nav class="nav">
       <a class="hide-sm" href="#how">이렇게 써요</a>
       <a class="hide-sm" href="#kid">아이 앱</a>
-      <a class="hide-sm" href="#parent">보호자 앱</a>
+      <a class="hide-sm" href="#promise">가족 약속</a>
+      <a href="#download">앱 받기</a>
       <a href="support.html">문의</a>
     </nav>
   </div>
@@ -36,17 +37,17 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="badge">지금 테스트 중이에요</span>
-        <h1 class="jua">올린 문제지가<br><em>아이의 매일 공부</em>가 됩니다</h1>
-        <p class="lead">학교에서 받은 문제지, 집에 있는 교재, 단어장을 올려 주세요. AI가 문항을 만들고, 보호자가 확인한 문항만 아이에게 매일 미션으로 나갑니다. 틀린 문제는 다시 묻고, 배운 문제는 잊을 때쯤 복습합니다.</p>
+        <span class="badge">7일 무료 체험</span>
+        <h1 class="jua">학원에 가지 않아도<br><em>매일 공부하는 습관</em></h1>
+        <p class="lead">우리 학교 시험에 맞춘 문제를 고르고, 아이가 틀린 유형을 찾아 다시 풀게 하고, 매일의 공부 일정을 챙기는 일. 대치루틴의 AI 학습 설계 도우미가 맡고, 부모님은 확인하고 승인만 해 주시면 됩니다.</p>
         <div class="cta">
-          <a class="btn btn-yellow" href="support.html#join">테스트 참여 문의</a>
+          <a class="btn btn-yellow" href="#download">앱 받기</a>
           <a class="btn btn-ghost" href="#how">어떻게 쓰나요</a>
         </div>
       </div>
       <div class="phones">
-        <img class="phone" src="assets/img/a-home-progress.jpg" alt="아이 앱 홈: 오늘의 문제 6개, 2개 풀었어요" width="508" height="1100">
-        <img class="phone" src="assets/img/a-solve-mc-wrong.jpg" alt="아이 앱 풀이: 틀리면 정답과 해설을 보여 줌" width="508" height="1100">
+        <img class="phone" src="assets/img/p-exam.jpg" alt="부모님 앱 시험대비: 수학 D-6, 오늘 12문제" width="560" height="1218">
+        <img class="phone" src="assets/img/c-solve.jpg" alt="아이 앱 풀이: 힌트를 보고 정답, 별 10개" width="560" height="1218">
       </div>
     </div>
   </section>
@@ -54,24 +55,73 @@
   <section id="how">
     <div class="wrap">
       <div class="eyebrow">이렇게 써요</div>
-      <h2>자료를 올리면 하루 분량의 미션이 됩니다</h2>
-      <p class="sub">보호자는 "대치루틴 부모" 앱, 아이는 "대치루틴" 앱을 씁니다. 두 앱은 6자리 연결 코드로 이어집니다.</p>
+      <h2>부모님 앱과 아이 앱, 두 개로 이루어져 있어요</h2>
+      <p class="sub">부모님이 가입하고 아이의 학년을 등록하면 연결 코드가 나와요. 아이는 "대치루틴" 앱을 설치하고 코드만 넣으면 됩니다.</p>
       <div class="steps">
         <div class="step">
-          <h3>자료 올리기</h3>
-          <p>PDF 문제지, 단어장 CSV, 또는 문제지·교재를 휴대폰으로 찍은 사진(10장까지)을 올려요.</p>
+          <h3>문제 준비</h3>
+          <p>학교 프린트나 시험지를 사진·PDF로 올리거나, 국어·영어·수학·과학·사회 문제 은행에서 받아요.</p>
         </div>
         <div class="step">
-          <h3>AI가 문항 만들기</h3>
-          <p>객관식, 빈칸, 철자, 단어 카드로 만들어요. 문제지라면 원래 문항을 그대로 옮기고 정답표와 맞춰 봐요.</p>
+          <h3>여러 AI가 확인</h3>
+          <p>읽는 AI, 정답표 없이 푸는 AI, 서버 계산, 다른 회사의 검수 AI가 서로 확인해요.</p>
         </div>
         <div class="step">
-          <h3>보호자가 확인</h3>
-          <p>AI가 만든 문항을 보고 고치거나 지우고 승인해요. 승인한 문항만 아이에게 나가요.</p>
+          <h3>부모님 승인</h3>
+          <p>확신할 수 없는 문항은 '꼭 확인' 표시와 이유를 붙여 먼저 보여 드려요. 원본 사진을 옆에 두고 확인해요.</p>
         </div>
         <div class="step">
           <h3>매일 미션</h3>
-          <p>기간, 하루 분량, 쉬는 요일을 정하면 문항을 날짜에 고르게 나눠 매일 미션으로 줘요.</p>
+          <p>하루 열 문제, 평일부터 시작해요. 시험이 다가오면 시험일에서 거꾸로 매일의 분량을 나눠요.</p>
+        </div>
+      </div>
+      <div class="feature-row">
+        <ul class="feature-list light">
+          <li><b>같은 유형, 처음 보는 문제</b><span>원래 문항의 유형과 난이도만 보고 새 문제를 써요. 서로 다른 두 AI가 따로 풀어 답이 같을 때만 남아요.</span></li>
+          <li><b>문제 은행</b><span>교과서 유형과 학교 기출 유형으로 묶은 회분이 과목별로 있어요. 지금은 중학교 3학년 문제가 중심이고, 다른 학년은 차례로 더해요.</span></li>
+        </ul>
+        <div class="shots">
+          <img class="phone" src="assets/img/p-review.jpg" alt="문제 확인: 원본 사진과 함께 보고 확인" width="560" height="1218" loading="lazy">
+          <img class="phone" src="assets/img/p-bank.jpg" alt="문제 은행: 중3 수학 2학기 기말 대비 회분" width="560" height="1218" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="exam" class="alt">
+    <div class="wrap">
+      <div class="feature-row flip">
+        <div>
+          <div class="eyebrow">시험대비</div>
+          <h2>시험일부터 거꾸로, 매일의 분량을 나눠요</h2>
+          <p class="sub">시험 날짜와 범위를 고르면 새 문제는 시험 닷새 전까지 모두 풀고, 그 뒤로는 복습에 집중해요. 공부 강도는 다섯 단계 중에서 고르고, 강도마다 언제 끝나는지 미리 보여 드려요.</p>
+          <ul class="feature-list light" style="margin-top:24px">
+            <li><b>약한 유형 찾기</b><span>단원마다 최근의 첫 풀이로 얼마나 익혔는지 보고, 반복해서 흔들리는 단원과 유형을 찾아요. 힌트를 보고 맞힌 문제는 아직 다 익히지 못한 것으로 세요.</span></li>
+            <li><b>밤마다 미세 조정</b><span>아이가 잠든 사이 어제 틀린 수학 문제의 숫자와 조건을 바꾼 새 문제를 만들어요. 검산을 통과한 문제만, 하루 분량은 늘리지 않고 넣어요.</span></li>
+          </ul>
+        </div>
+        <div class="shots">
+          <img class="phone" src="assets/img/p-exam-create.jpg" alt="시험대비 만들기: 시험일과 새 문제·복습 기간을 달력에" width="560" height="1218" loading="lazy">
+          <img class="phone" src="assets/img/p-home.jpg" alt="부모님 앱 홈: 오늘 남은 문제와 시험 D-6" width="560" height="1218" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="coach">
+    <div class="wrap">
+      <div class="feature-row">
+        <div>
+          <div class="eyebrow">AI 코치</div>
+          <h2>대화로 묻고, 부탁하고, 승인해요</h2>
+          <p class="sub">이번 주 공부는 어땠는지, 약한 단원은 어디인지 물으면 아이의 실제 풀이 기록을 읽고 답해요. "평일 밤 아홉 시부터 열한 시까지 앱을 잠가 줘"처럼 부탁하면, 무엇이 바뀌는지 카드로 먼저 보여 드리고 부모님이 승인해야 실행돼요.</p>
+          <ul class="feature-list light" style="margin-top:24px">
+            <li><b>잠금 해제 요청도 대화에서</b><span>아이의 요청이 카드로 도착해요. 15분, 30분, 1시간, 오늘 하루 중에 골라 허락하거나 거절해요.</span></li>
+            <li><b>리포트와 주간 보고</b><span>자주 틀리는 단원과 이번 주에 보완한 부분을 정리해 드려요.</span></li>
+          </ul>
+        </div>
+        <div class="shots">
+          <img class="phone" src="assets/img/p-coach.jpg" alt="AI 코치: 잠금 시간대 더하기 카드, 누르기 전에는 바뀌지 않음" width="560" height="1218" loading="lazy">
         </div>
       </div>
     </div>
@@ -79,44 +129,40 @@
 
   <section id="kid" class="kid">
     <div class="wrap">
+      <img class="mascot" src="assets/img/memonyang_study.png" alt="" width="88" height="88">
       <div class="eyebrow">아이 앱 "대치루틴"</div>
-      <h2 class="jua">째깍이와 함께 오늘 미션 끝!</h2>
-      <p class="sub">밤하늘 화면에서 캐릭터 째깍이가 함께해요. 가입도 광고도 없이, 연결 코드만 넣으면 시작해요.</p>
+      <h2 class="jua">메모냥과 함께 오늘의 미션 끝!</h2>
+      <p class="sub">가입도 광고도 없이, 연결 코드만 넣으면 시작해요.</p>
       <div class="kid-grid">
         <ul class="feature-list">
-          <li><b>오늘 할 만큼만</b><span>커리큘럼마다 오늘의 문제가 카드로 보여요. 단어는 먼저 슬라이드로 보고 퀴즈로 넘어가요.</span></li>
-          <li><b>틀리면 한 번 더</b><span>틀린 문제는 정답과 해설을 보고 미션 끝에 한 번 더 풀어요.</span></li>
-          <li><b>잊을 때쯤 복습</b><span>맞힌 문제는 2일, 4일, 7일, 15일 간격으로 다시 나오고, 틀린 문제는 다음 날 다시 나와요.</span></li>
-          <li><b>다시 풀어 볼까요?</b><span>전에 틀렸던 문제를 홈에서 다시 풀어 볼 수 있어요. 그 기록은 보호자가 볼 수 있어요.</span></li>
+          <li><b>오늘 할 만큼만</b><span>정해진 분량을 풀고, 막히면 힌트를 볼 수 있어요.</span></li>
+          <li><b>별 모으고 친구 만나기</b><span>처음 맞힌 문제마다 별을 받고, 모은 별로 메모냥과 함께할 친구들을 하나씩 만나요.</span></li>
+          <li><b>스스로 집중</b><span>집중하고 싶을 때는 집중 모드를 켜 몇 분 동안 다른 앱을 잠시 닫아 둬요.</span></li>
+          <li><b>잊을 때쯤 복습</b><span>틀린 문제는 다시 나오고, 맞힌 문제도 알맞은 때에 다시 물어요.</span></li>
         </ul>
         <div class="shots">
-          <img class="phone" src="assets/img/a-slides-middle.jpg" alt="단어 슬라이드" width="508" height="1100" loading="lazy">
-          <img class="phone" src="assets/img/a-done.jpg" alt="오늘 미션 끝 화면" width="508" height="1100" loading="lazy">
+          <img class="phone" src="assets/img/c-solve.jpg" alt="문제 풀이: 정답, 별 10개" width="560" height="1218" loading="lazy">
+          <img class="phone" src="assets/img/c-friends.jpg" alt="친구: 별로 친구 데려오기" width="560" height="1218" loading="lazy">
         </div>
       </div>
     </div>
   </section>
 
-  <section id="parent">
+  <section id="promise">
     <div class="wrap">
-      <div class="eyebrow">보호자 앱 "대치루틴 부모"</div>
-      <h2>오늘 했는지, 무엇을 어려워하는지 한눈에</h2>
-      <p class="sub">자녀를 최대 5명까지 등록하고, 자녀마다 커리큘럼을 따로 만들 수 있어요.</p>
-      <div class="cards">
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
-          <h3>오늘 진행</h3>
-          <p>홈에서 자녀마다 오늘 미션을 얼마나 했는지 진행 막대로 보여요. 자녀 상세에서는 커리큘럼별로 볼 수 있어요.</p>
+      <div class="feature-row flip">
+        <div>
+          <div class="eyebrow">가족 약속</div>
+          <h2>서로 동의해야 켜져요</h2>
+          <p class="sub">앱 잠금과 위치 알림은 부모님이 혼자 켤 수 없어요. 아이가 자기 폰에서 약속 내용을 읽고 동의하고, 부모님이 확인해야 시작돼요. 약속은 언제든 끌 수 있고, 한쪽이 끄면 상대에게도 알려 줘요.</p>
+          <ul class="feature-list light" style="margin-top:24px">
+            <li><b>앱 잠금</b><span>쉴 앱은 아이와 함께 골라요. 전화, 문자, 대치루틴은 언제나 열려 있어요. 공부 시간으로 정하면 오늘의 미션을 마쳤을 때 풀리고, 약속 시간으로 정하면 그 시간 동안 쉬어요.</span></li>
+            <li><b>장소 도착 알림</b><span>등록한 학원·학교에 도착하거나 나올 때 알려 드려요. 서버로 가는 것은 도착 사실과 시각뿐이고, 실시간 위치나 이동 경로는 모으지 않아요. 약속을 끄면 위치 기록도 지워요.</span></li>
+          </ul>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div>
-          <h3>커리큘럼</h3>
-          <p>세트를 고르고 기간, 하루 분량, 쉬는 요일을 정하면 미리보기로 하루 몇 문제인지 먼저 알려 줘요.</p>
-        </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12l2.5 2.5L16 9"/></svg></div>
-          <h3>오답노트</h3>
-          <p>아이가 틀린 문제와 그때 낸 답, 틀린 횟수, 다음 복습일을 모아 봐요. 많이 틀린 순으로 보고, 문항이 잘못됐으면 바로 고쳐요.</p>
+        <div class="shots">
+          <img class="phone" src="assets/img/c-agree.jpg" alt="아이 앱: 앱 잠금을 켜기 전에 알려 줄게요" width="560" height="1218" loading="lazy">
+          <img class="phone" src="assets/img/c-lock.jpg" alt="잠긴 앱: 지금 쉬는 중, 문제 풀고 열기" width="560" height="1218" loading="lazy">
         </div>
       </div>
     </div>
@@ -125,21 +171,45 @@
   <section class="trust">
     <div class="wrap">
       <div class="eyebrow">안심하고 쓸 수 있게</div>
-      <h2>아이 정보는 적게, 확인은 보호자가</h2>
+      <h2>아이 정보는 적게, 확인은 부모님이</h2>
       <div class="trust-grid">
-        <div class="trust-item"><span class="dot"></span><div><h3>확인을 거친 문항만</h3><p>AI가 만든 문항에는 틀린 내용이 있을 수 있어요. 올린 자료로 만든 문항은 보호자가 확인하고 승인한 것만, 문제 은행과 다시 도전 문제는 정답 검산을 거친 뒤 보호자가 하나씩 확인하지 않고 나갈 수 있어요.</p></div></div>
-        <div class="trust-item"><span class="dot"></span><div><h3>아이 정보는 별명과 학년</h3><p>아이 앱은 가입이 없고 이름, 연락처, 사진을 받지 않아요. 장소 도착 알림을 켜도 위치 좌표는 휴대전화 밖으로 보내지 않아요.</p></div></div>
-        <div class="trust-item"><span class="dot"></span><div><h3>아이 앱은 광고 없음</h3><p>아이 앱에는 광고가 없어요. 보호자 앱은 무료 체험 기간에만 관심사에 맞추지 않는 광고가 나오고, 구독하면 사라져요. 별도의 이용 분석 도구는 넣지 않았어요.</p></div></div>
-        <div class="trust-item"><span class="dot"></span><div><h3>가족 데이터는 가족만</h3><p>통신은 암호화하고, 가족의 데이터는 그 가족의 보호자와 연결된 아이 기기만 볼 수 있어요.</p></div></div>
+        <div class="trust-item"><span class="dot"></span><div><h3>확인을 거친 문항만</h3><p>AI가 만든 문항에는 틀린 내용이 있을 수 있어요. 올린 자료로 만든 문항은 부모님이 확인하고 승인한 것만, 문제 은행과 밤마다 만드는 새 문제는 정답 검산을 거친 뒤 부모님이 하나씩 확인하지 않고 나갈 수 있어요.</p></div></div>
+        <div class="trust-item"><span class="dot"></span><div><h3>아이 정보는 별명과 학년</h3><p>아이 앱은 가입이 없고 이름, 연락처, 사진을 받지 않아요. 아이의 이름이나 장소 주소는 AI에게 그대로 보내지 않고 가려서 전달해요.</p></div></div>
+        <div class="trust-item"><span class="dot"></span><div><h3>아이 앱은 광고 없음</h3><p>아이 앱에는 광고가 없어요. 부모님 앱은 무료 체험 기간에만 관심사에 맞추지 않는 광고가 나오고, 구독하면 사라져요. 별도의 이용 분석 도구는 넣지 않았어요.</p></div></div>
+        <div class="trust-item"><span class="dot"></span><div><h3>가족 데이터는 가족만</h3><p>통신은 암호화하고, 가족의 데이터는 그 가족의 부모님과 연결된 아이 기기만 볼 수 있어요.</p></div></div>
       </div>
     </div>
   </section>
 
-  <section class="closing">
+  <section id="download" class="closing download">
     <div class="wrap">
-      <h2>테스트에 함께해 주세요</h2>
-      <p class="sub">지금은 iOS와 Android에서 비공개 테스트 중이에요. 참여를 원하시면 문의 페이지의 이메일로 알려 주세요.</p>
-      <a class="btn btn-blue" href="support.html#join">참여 방법 보기</a>
+      <h2>지금 7일 무료 체험으로 시작해 보세요</h2>
+      <p class="sub">부모님 폰에는 "대치루틴 부모", 아이 폰에는 "대치루틴"을 설치해 주세요.</p>
+      <div class="apps">
+        <div class="app">
+          <img src="assets/img/icon-parent.png" alt="" width="64" height="64">
+          <div>
+            <h3>대치루틴 부모</h3>
+            <p>부모님 폰에 설치해요</p>
+            <div class="links">
+              <a href="https://apps.apple.com/app/id6836664102">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.shs5029.haru.parent">Google Play</a>
+            </div>
+          </div>
+        </div>
+        <div class="app">
+          <img src="assets/img/icon-child.png" alt="" width="64" height="64">
+          <div>
+            <h3>대치루틴</h3>
+            <p>아이 폰에 설치해요</p>
+            <div class="links">
+              <a href="https://apps.apple.com/app/id6836664237">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.shs5029.haru.child">Google Play</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="trial" href="support.html">궁금한 점은 문의 페이지로 알려 주세요 ›</a>
     </div>
   </section>
 </main>
